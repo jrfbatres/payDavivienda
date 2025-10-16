@@ -5,7 +5,7 @@
   channel = "stable-23.11"; # or "unstable"
   # Use https://search.nixos.org/packages to find packages
   packages = [
-    pkgs.zulu17
+    pkgs.zulu8
     pkgs.maven
   ];
   # Sets environment variables in the workspace
@@ -23,7 +23,7 @@
       };
       # Runs when a workspace is (re)started
       onStart = {
-        run-server = "PORT=3000 mvn spring-boot:run";
+        run-server = "mvn spring-boot:run";
       };
     };
   };
